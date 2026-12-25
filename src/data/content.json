@@ -6,7 +6,7 @@
   "tagline": "School & Nonprofit Paper Auction Bid & Checkout Pack",
   "siteUrl": "https://paddletally.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 19,
   "checkoutUrl": "https://www.creem.io/payment/prod_MpspfF84NxaXpzlOxC2zh",
   "supportEmail": "lshizhen56@gmail.com",
@@ -1916,5 +1916,7 @@
   "guides": [
     "silent-auction-bid-sheet-increments",
     "school-auction-checkout-paddle-raise"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
