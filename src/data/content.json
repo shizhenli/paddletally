@@ -1,0 +1,1920 @@
+{
+  "slug": "paddletally",
+  "siteId": "G13-paddletally",
+  "brandName": "PaddleTally",
+  "designVariant": "editorial-warm",
+  "tagline": "School & Nonprofit Paper Auction Bid & Checkout Pack",
+  "siteUrl": "https://paddletally.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_MpspfF84NxaXpzlOxC2zh",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "School Auction Paper Bid & Handoff Pack",
+  "productShortName": "Auction Bid & Handoff Pack",
+  "serviceOnly": false,
+  "niche": "PTA/PTO and small nonprofit paper auction organizers",
+  "hero": {
+    "eyebrow": "Paper auction bids, checkout lanes and paddle raises",
+    "titleHtml": "Bid sheets that make sense, a checkout line that moves — <em>and a clean handoff at the end of the night.</em>",
+    "lead": "PaddleTally gives PTA, PTO and small nonprofit auction teams a printable bid and checkout system: starting bids, increments, bidder totals, checkout lanes, paddle raise and raffle counts — so the money is counted once and the line keeps moving.",
+    "primaryCta": "Try the free bid increment calculator",
+    "secondaryCta": "Get the $19 auction pack",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Made for paper auction nights",
+      "Workbook works offline"
+    ],
+    "chip": "For PTA, PTO and small nonprofit auctions",
+    "badgeLabel": "Sample auction night",
+    "badgeValue": "$8,420",
+    "badgeNote": "net after fees · 118 bidders",
+    "heroAlt": "Paper silent auction bid sheets, table signs and a checkout tally sheet on a school gym table"
+  },
+  "seo": {
+    "homeTitle": "School Auction Bid Sheet & Checkout Calculators | PaddleTally",
+    "homeDescription": "Free calculators for school and nonprofit paper auctions: set starting bids and increments, estimate net proceeds, plan checkout lanes and total paddle raise and raffle income — plus a $19 printable auction pack.",
+    "proKitTitle": "PaddleTally School Auction Paper Bid & Handoff Pack — $19 Printable Kit",
+    "proKitDescription": "Print bid sheets, item catalog pages, checkout handoff sheets and paddle raise tally pages for a school or nonprofit auction. Four linked worksheets and printable forms for one low price of $19.",
+    "guidesTitle": "School Auction Bid Sheet & Checkout Guides | PaddleTally",
+    "guidesDescription": "Practical guides for PTA, PTO and nonprofit auction teams: set starting bids and increments, design paper bid sheets, plan checkout lanes and total paddle raise and raffle income."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to run auction night",
+    "title": "From “we will figure out checkout at the end” to a counted, signed handoff.",
+    "lead": "Paper auctions are decided in the last hour. Bid sheets run out of lines, checkout volunteers guess which bidder won which item, and the paddle raise total lives on three different scraps of paper. PaddleTally turns the whole night into a set of printed sheets and one tally workbook that matches.",
+    "beforeTag": "Before PaddleTally",
+    "beforeTitle": "Handwritten sheets, long lines, crossed-out totals.",
+    "beforeLead": "Every committee builds the forms from scratch the week of the event. Starting bids are guessed, bid sheets have too few lines, and the checkout table has no way to reconcile what was written on the sheet with what the bidder owes.",
+    "beforeItems": [
+      "Starting bids and increments set by memory, so some items sell for far less than they cost.",
+      "Bid sheets with too few lines, forcing bidders to scribble in the margin.",
+      "Checkout totals rebuilt by hand from a pile of bid sheets at the end of the night.",
+      "Paddle raise and raffle money counted twice or not counted at all."
+    ],
+    "afterTag": "With PaddleTally",
+    "afterTitle": "Printed, matched and handed off.",
+    "afterLead": "Every item gets a printed bid sheet with a clear starting bid and increment. The checkout ledger matches bidder to items, the paddle raise page totals pledges, raffle and matching gifts, and the handoff sheet travels with the cash box.",
+    "afterItems": [
+      "A bid sheet format with enough lines and a clear increment at the top.",
+      "An item catalog with donor, value, category and sheet number for every lot.",
+      "A checkout ledger that lists each bidder, item count, amount due and payment method.",
+      "A paddle raise and raffle tally that reconciles with the cash box."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Auction Bid & Checkout Workbook",
+        "description": "Four linked worksheets: Bid Sheets, Item Catalog, Checkout Ledger and Paddle Raise & Raffle.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "PDF",
+        "title": "Printable Bid Sheet & Table Sign Pack",
+        "description": "Bid sheet templates with line counts, increment blocks and table signs sized for standard letter paper.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Checkout & Bidder Handoff Sheets",
+        "description": "Checkout tally sheets, bidder handoff slips and a cash box reconciliation page for the end of the night.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "CSV",
+        "title": "Item & Donor Starter",
+        "description": "Editable rows for item name, donor, category, fair value, starting bid, increment and sheet number.",
+        "file": ".csv"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the auction workbook before you buy it.",
+    "lead": "Click through the four worksheets. This is the same formula-linked structure you get in the School Auction Paper Bid & Handoff Pack — built for a committee working from a folding table and a cash box.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One auction, one set of numbers.",
+    "sideLead": "Start with the item catalog, print the bid sheets, log bidder totals at checkout and reconcile the paddle raise and raffle at the end of the night.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a printable bid sheet and table sign pack, checkout handoff slips and an editable item and donor starter CSV.",
+    "imageAlt": "Illustrated preview of the PaddleTally auction workbook with bid sheets, item catalog and checkout ledger tabs",
+    "tabs": [
+      {
+        "key": "bids",
+        "label": "Bid Sheets",
+        "sheetTitle": "Bid_Sheets.xlsx · Spring Gala · 24 lots",
+        "columns": [
+          "Item",
+          "Value",
+          "Start bid",
+          "Increment",
+          "Top bid"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Weekend cabin stay",
+            "$450",
+            "$150",
+            "$25",
+            "$325"
+          ],
+          [
+            "Signed team jersey",
+            "$180",
+            "$60",
+            "$10",
+            "$140"
+          ],
+          [
+            "Dinner for 6",
+            "$260",
+            "$90",
+            "$15",
+            "$190"
+          ],
+          [
+            "Class art canvas",
+            "$120",
+            "$40",
+            "$5",
+            "$85"
+          ]
+        ],
+        "highlight": [
+          "4 sample lots",
+          "$1,010 value",
+          "$340 start",
+          "$55 inc",
+          "$740 top bids"
+        ],
+        "footer": "Starting bids and increments are calculated from fair value; each printed sheet uses the same numbers.",
+        "pill": "$740 in top bids"
+      },
+      {
+        "key": "catalog",
+        "label": "Item Catalog",
+        "sheetTitle": "Item_Catalog.xlsx · Spring Gala · Donor list",
+        "columns": [
+          "Item",
+          "Donor",
+          "Category",
+          "Sheet #",
+          "Status"
+        ],
+        "numericCols": [
+          3
+        ],
+        "rows": [
+          [
+            "Weekend cabin stay",
+            "Harbor View Lodge",
+            "Travel",
+            "01",
+            "Open"
+          ],
+          [
+            "Signed team jersey",
+            "Riverside Sports",
+            "Sports",
+            "02",
+            "Open"
+          ],
+          [
+            "Dinner for 6",
+            "Chef Maria's Kitchen",
+            "Dining",
+            "03",
+            "Open"
+          ],
+          [
+            "Class art canvas",
+            "Room 12 families",
+            "Class art",
+            "04",
+            "Open"
+          ]
+        ],
+        "highlight": [
+          "Catalog",
+          "24 lots",
+          "18 donors",
+          "4 sheets shown",
+          "Ready to print"
+        ],
+        "footer": "Sheet numbers match the printed bid sheets so checkout can find the lot without guessing.",
+        "pill": "24 lots cataloged"
+      },
+      {
+        "key": "checkout",
+        "label": "Checkout Ledger",
+        "sheetTitle": "Checkout_Ledger.xlsx · Bidder handoff",
+        "columns": [
+          "Bidder",
+          "Items",
+          "Amount due",
+          "Paid",
+          "Method"
+        ],
+        "numericCols": [
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "Bidder 118 · Alvarez",
+            "3",
+            "$410",
+            "$410",
+            "Card"
+          ],
+          [
+            "Bidder 104 · Chen",
+            "2",
+            "$225",
+            "$225",
+            "Cash"
+          ],
+          [
+            "Bidder 127 · Patel",
+            "1",
+            "$140",
+            "$140",
+            "Card"
+          ],
+          [
+            "Bidder 110 · Brooks",
+            "2",
+            "$185",
+            "$185",
+            "Check"
+          ]
+        ],
+        "highlight": [
+          "4 bidders",
+          "8 items",
+          "$960 due",
+          "$960 paid",
+          "0 open"
+        ],
+        "footer": "Checkout matches the bidder number to the item sheet, collects payment and records the method for reconciliation.",
+        "pill": "$960 reconciled"
+      },
+      {
+        "key": "paddle",
+        "label": "Paddle Raise",
+        "sheetTitle": "Paddle_Raise.xlsx · Table totals and raffle",
+        "columns": [
+          "Table",
+          "Pledges",
+          "Raffle",
+          "Match",
+          "Total"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Table 1 · Green",
+            "$2,400",
+            "$360",
+            "$1,200",
+            "$3,960"
+          ],
+          [
+            "Table 2 · Blue",
+            "$2,950",
+            "$420",
+            "$1,475",
+            "$4,845"
+          ],
+          [
+            "Table 3 · Gold",
+            "$3,100",
+            "$540",
+            "$1,550",
+            "$5,190"
+          ],
+          [
+            "Table 4 · Red",
+            "$2,150",
+            "$300",
+            "$1,075",
+            "$3,525"
+          ]
+        ],
+        "highlight": [
+          "4 tables",
+          "$10,600 pledges",
+          "$1,620 raffle",
+          "$5,300 match",
+          "$17,520 total"
+        ],
+        "footer": "Pledges, raffle tickets and matching gifts are totalled by table and checked against the cash box.",
+        "pill": "$17,520 raised"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Can I use the pack for a school PTA auction with paper bids?",
+      "a": "Yes. The kit is built for PTA, PTO and small nonprofit paper auctions: printed bid sheets, a catalog, a checkout ledger and a paddle raise and raffle tally. The worksheets are editable so you can use your own item names, donor names and bidder numbering."
+    },
+    {
+      "q": "Is PaddleTally a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-auction charges or renewals. The free calculators stay free, and the workbook and printable PDFs are yours to keep and reuse for future events."
+    },
+    {
+      "q": "Do I need Excel or special software to open the pack?",
+      "a": "No special software is required. The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The bid sheets and handoff forms are PDFs, and the starter list is a plain .csv."
+    },
+    {
+      "q": "What is the difference between a silent auction bid and a paddle raise?",
+      "a": "A silent auction bid is attached to a specific item on a paper sheet. A paddle raise is a direct donation pledge made during the live appeal. The workbook tracks them separately so item totals and donation totals can be reconciled without mixing the two."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If a file does not open or you are unsure how to print the bid sheets or set up your item list, email support and we will help you get the pack running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A tidier auction night.",
+    "lead": "Start with the free calculators. When you are ready to stop rebuilding bid sheets the week of the event, the auction pack is $19 once — and it is yours to reuse for every future auction.",
+    "cardEyebrow": "PaddleTally School Auction Paper Bid & Handoff Pack",
+    "cardTitle": "Bid sheets, catalog, checkout and paddle raise in one printable system.",
+    "cardLead": "A complete paper auction pack for school and nonprofit teams: four linked worksheets, printable bid sheets, checkout handoff forms and a paddle raise tally.",
+    "note": "No subscription. No per-auction fees. Works offline.",
+    "features": [
+      "4-tab Auction Bid & Checkout Workbook (.xlsx)",
+      "Printable bid sheets, table signs and checkout handoff forms (PDFs)",
+      "Item & donor starter list (.csv) with starting bid and increment fields",
+      "Checkout ledger with bidder number, item count, amount due and payment method",
+      "Paddle raise and raffle tally with matching gifts and goal tracking",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Auction Pack — $19",
+    "guarantee": "14-day money-back guarantee. If the pack does not fit your auction workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "School Auction Paper Bid & Handoff Pack",
+    "heroEyebrow": "PaddleTally Paper Auction Pack",
+    "heroTitle": "Run paper bids and checkout like a counted system.",
+    "heroLead": "Stop rebuilding bid sheets the week of the gala. Get one printable pack that keeps item starting bids, bidder totals, checkout payments, paddle raise pledges and raffle income in matching sheets.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-auction charges. 14-day money-back guarantee.",
+    "cta": "Get the Auction Pack — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: bid sheets, item catalog, checkout ledger and a paddle raise and raffle tally.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from item list to reconciled auction night.",
+    "stepsLead": "Build the catalog once, print the bid sheets and checkout slips, then use the same workbook to reconcile the cash box at the end of the night.",
+    "steps": [
+      {
+        "title": "Catalog the items and set starting bids",
+        "description": "Enter each item, donor, fair value, category and sheet number. Set a starting bid and a rounded increment for every lot so printed bid sheets match the workbook."
+      },
+      {
+        "title": "Print bid sheets and table signs",
+        "description": "Print the bid sheet pages and table signs, place them beside each item and keep the sheet numbers visible so checkout can find each lot quickly."
+      },
+      {
+        "title": "Check out bidders and reconcile the night",
+        "description": "Log each bidder's items and payment method, total the paddle raise, raffle and matching gifts by table, and compare every total with the cash box before the handoff."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 auction pack.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the workbook on a laptop, print the forms at the school copier and reuse them for the next event.",
+    "compareEyebrow": "Free tools vs Pro Pack",
+    "compareTitle": "Free calculators size one sheet. The pack runs the whole auction.",
+    "compareLead": "The free web calculators stay free. The pack is for auction committees that need one consistent bid sheet, catalog, checkout ledger and paddle raise tally for the whole night.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Pack · $19"
+    ],
+    "compareRows": [
+      [
+        "Bid sheets",
+        "Calculate one starting bid and increment",
+        "Bid Sheets tab and printable bid sheet templates for every lot"
+      ],
+      [
+        "Item catalog",
+        "Not included",
+        "Item Catalog tab with donor, category, sheet number and status"
+      ],
+      [
+        "Checkout",
+        "Plan checkout lanes for one scenario",
+        "Checkout Ledger tab with bidder, items, amount due, paid and method"
+      ],
+      [
+        "Net proceeds",
+        "Estimate net proceeds for one event",
+        "Bid Sheets, Checkout and Paddle Raise tabs linked in one workbook"
+      ],
+      [
+        "Paddle raise and raffle",
+        "Total one paddle raise scenario",
+        "Paddle Raise tab with pledge tiers, raffle, match and goal"
+      ],
+      [
+        "Handoff forms",
+        "Not included",
+        "Printable checkout slips, table signs and cash box reconciliation"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Pack questions",
+    "faqTitle": "A few things auction chairs ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The bid sheets and handoff forms are PDFs, and the starter list is a plain .csv. No macros or add-ins are required."
+      },
+      {
+        "q": "Can I edit the bid sheet wording and table signs?",
+        "a": "Yes. The PDF pack is designed for standard letter paper and the workbook fields are editable. Many committees add their event name, date and a short rule line before printing. Keep the starting bid and increment wording consistent with the bid sheet tab."
+      },
+      {
+        "q": "How many auction items can I catalog?",
+        "a": "The workbook is row-based and ships with example rows, so you can add lots up to the limits of your spreadsheet app. A school or small nonprofit auction with 20 to 150 items fits comfortably in one file."
+      },
+      {
+        "q": "Does the pack handle matching gifts on the paddle raise?",
+        "a": "Yes. The Paddle Raise tab has a match percentage or fixed match line, raffle ticket income and a goal tracker. Enter the match rate your sponsor agreed to and the workbook shows the combined total."
+      },
+      {
+        "q": "How is the pack delivered?",
+        "a": "Files are delivered as an instant digital download after checkout. If something does not open or you need help setting up your item list, email support and we will help you get the pack working."
+      }
+    ],
+    "buyTitle": "Get the PaddleTally School Auction Paper Bid & Handoff Pack",
+    "buyLead": "Everything you need to print bid sheets, catalog items, check out bidders and total the paddle raise — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab bid sheet, item catalog, checkout and paddle raise workbook (.xlsx)",
+      "Printable bid sheet, table sign and handoff forms (PDFs)",
+      "Item & donor starter list (.csv) plus a cash box reconciliation page",
+      "Works offline, reuses every auction, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "bid-increment-calculator",
+      "name": "Silent Auction Starting Bid & Increment Calculator",
+      "navLabel": "Bid Increment Calculator",
+      "navHint": "Starting bid and sheet lines",
+      "cardTitle": "Silent Auction Starting Bid & Increment Calculator",
+      "cardDescription": "Set a starting bid, rounded increment and bid sheet line count from an item's fair value and target recovery.",
+      "cardCta": "Set a bid sheet",
+      "icon": "tag",
+      "seoTitle": "Silent Auction Starting Bid & Increment Calculator (Free) | PaddleTally",
+      "seoDescription": "Free silent auction calculator: enter item value, starting bid percentage, increment percentage and rounding to get a starting bid, bid increment, sheet top line and bids to target.",
+      "eyebrow": "Free bid sheet tool",
+      "heroTitle": "Silent Auction Starting Bid & Increment Calculator",
+      "heroLead": "Turn an item's fair value into a starting bid, a clean increment and enough lines to reach your target.",
+      "metaPills": [
+        "No sign-up",
+        "Rounded bid steps",
+        "Works on mobile"
+      ],
+      "intro": "A silent auction item fails in two predictable ways: the starting bid is so high that nobody opens the sheet, or the increment is so small that bidders write in the margins. This calculator starts from fair value, chooses a rounded starting bid and increment, and shows how many bids it takes to reach your target recovery. Use it to print consistent bid sheets for the whole catalog.",
+      "formulaTitle": "How the bid sheet numbers are set",
+      "formulaLead": "The model uses fair value as the anchor, rounds the starting bid up to a clean currency step and sets the increment as a share of that starting bid.",
+      "formulas": [
+        {
+          "label": "Starting bid",
+          "code": "Round up (Item value × Starting bid % ÷ 100) to the nearest Round-to step",
+          "note": "A common starting range is 25–35% of fair value for silent auction items."
+        },
+        {
+          "label": "Bid increment",
+          "code": "Max(Round-to step, Round up (Starting bid × Increment % ÷ 100) to the Round-to step)",
+          "note": "The increment should be easy to add in your head: $5, $10, $25 or more."
+        },
+        {
+          "label": "Top line on the sheet",
+          "code": "Starting bid + Increment × (Sheet lines − 1)",
+          "note": "Count the number of blank writer lines printed on the bid sheet."
+        },
+        {
+          "label": "Bids to target",
+          "code": "Round up ((Item value × Target recovery % ÷ 100 − Starting bid) ÷ Increment)",
+          "note": "If this exceeds the sheet lines, print more lines or add a second sheet."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Starting bid raw",
+            "$120 × 30%",
+            "$36.00"
+          ],
+          [
+            "Starting bid rounded",
+            "Round up $36 to the nearest $5",
+            "$40"
+          ],
+          [
+            "Increment raw",
+            "$40 × 12%",
+            "$4.80"
+          ],
+          [
+            "Increment rounded",
+            "Max($5, round up to $5)",
+            "$5"
+          ],
+          [
+            "Top line on sheet",
+            "$40 + $5 × (12 − 1)",
+            "$95"
+          ],
+          [
+            "Target sale",
+            "$120 × 85%",
+            "$102"
+          ],
+          [
+            "Bids to target",
+            "($102 − $40) ÷ $5, rounded up",
+            "13 bids"
+          ],
+          [
+            "Next bid after start",
+            "$40 + $5",
+            "$45"
+          ]
+        ]
+      },
+      "howToTitle": "How to set a bid sheet that keeps moving",
+      "steps": [
+        "Use fair value or a realistic retail price as the anchor, not what the committee hopes to raise.",
+        "Choose a starting bid around 25–35% of value for most silent auction items. For travel, experiences or signed memorabilia, test 20–25% to invite opening bids.",
+        "Set an increment that is easy to add under event lighting. $5 steps suit items under $100, $10 and $25 steps suit larger lots.",
+        "Print enough lines to reach your target recovery after the opening bid. If the calculation needs more lines than the sheet has, add lines or use a second page.",
+        "Print one bid sheet per item and keep the sheet number visible at the top so checkout can match it to the catalog."
+      ],
+      "notes": [
+        {
+          "heading": "Why low starting bids make more money",
+          "body": "A low starting bid is not a low sale price; it is an invitation to start writing. A $40 opening bid on a $120 basket gives bidders room to compete and still reach $85–$110 with a handful of increments. A $90 opening bid on the same basket often gets one bid or none, because the sheet looks expensive before the first pen touches it. The goal is a busy sheet with enough bidder names to create competition."
+        },
+        {
+          "heading": "Keep the increment simple",
+          "body": "Odd increments slow down bidders and create arithmetic mistakes at checkout. A $3 increment on a $45 starting bid produces totals like $51, $57 and $63 that nobody can add quickly. A $5 increment produces $45, $50, $55. Choose the round-to step first, then let the percentage formula land on a clean number. If the item value is very high, use a larger step rather than a complicated one."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a good starting bid for a silent auction item?",
+          "a": "For most donated goods and experiences, 25–35% of fair value is a practical starting range. Items that need competition to sell, such as restaurant gift cards or class baskets, often work at the lower end. Use the calculator to test a starting bid and see how many bids it takes to reach your target recovery."
+        },
+        {
+          "q": "How should I round bid increments?",
+          "a": "Round increments to $5, $10, $25 or another easy step that fits the item value. The calculator rounds both the starting bid and the increment to the step you choose, so the printed sheet is easy to read and checkout is easy to add up."
+        },
+        {
+          "q": "How many lines should a bid sheet have?",
+          "a": "Enough lines to reach the target sale price from the starting bid. If the calculator shows 13 bids to target and the sheet has 8 lines, print more lines or add a continuation page. A crowded sheet with scribbled margins is hard to reconcile at checkout."
+        }
+      ],
+      "calc": {
+        "title": "Silent Auction Starting Bid & Increment Calculator",
+        "subtitle": "Fair value to a rounded starting bid, increment and sheet range.",
+        "kicker": "Bid sheet",
+        "note": "Use a realistic fair value. Round starting bids and increments so bidders can add quickly.",
+        "presets": [
+          {
+            "key": "gift-basket",
+            "label": "Gift basket · $120",
+            "values": {
+              "itemValue": 120,
+              "startingPct": 30,
+              "incrementPct": 12,
+              "roundTo": "5",
+              "sheetLines": 12,
+              "targetRecoveryPct": 85
+            }
+          },
+          {
+            "key": "weekend-stay",
+            "label": "Weekend stay · $450",
+            "values": {
+              "itemValue": 450,
+              "startingPct": 25,
+              "incrementPct": 10,
+              "roundTo": "25",
+              "sheetLines": 10,
+              "targetRecoveryPct": 80
+            }
+          },
+          {
+            "key": "class-art",
+            "label": "Class art · $60",
+            "values": {
+              "itemValue": 60,
+              "startingPct": 35,
+              "incrementPct": 15,
+              "roundTo": "5",
+              "sheetLines": 8,
+              "targetRecoveryPct": 100
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "itemValue",
+            "label": "Item fair value",
+            "type": "number",
+            "default": 120,
+            "min": 5,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "startingPct",
+            "label": "Starting bid % of value",
+            "type": "range",
+            "default": 30,
+            "min": 10,
+            "max": 60,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "incrementPct",
+            "label": "Increment % of starting bid",
+            "type": "range",
+            "default": 12,
+            "min": 5,
+            "max": 30,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "roundTo",
+            "label": "Round to",
+            "type": "select",
+            "default": "5",
+            "options": [
+              {
+                "value": "1",
+                "label": "$1 step"
+              },
+              {
+                "value": "5",
+                "label": "$5 step"
+              },
+              {
+                "value": "10",
+                "label": "$10 step"
+              },
+              {
+                "value": "25",
+                "label": "$25 step"
+              }
+            ]
+          },
+          {
+            "key": "sheetLines",
+            "label": "Bid lines on the sheet",
+            "type": "number",
+            "default": 12,
+            "min": 2,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "key": "targetRecoveryPct",
+            "label": "Target recovery % of value",
+            "type": "range",
+            "default": 85,
+            "min": 50,
+            "max": 130,
+            "step": 5,
+            "unit": "%"
+          }
+        ],
+        "compute": "var value=Math.max(1,Number(v.itemValue));var startPct=Math.max(1,Number(v.startingPct));var incPct=Math.max(1,Number(v.incrementPct));var roundTo=Math.max(1,Number(v.roundTo));var lines=Math.max(2,Math.round(Number(v.sheetLines)));var targetPct=Math.max(1,Number(v.targetRecoveryPct));var rawStart=value*startPct/100;var startBid=Math.ceil(rawStart/roundTo)*roundTo;var rawInc=startBid*incPct/100;var increment=Math.max(roundTo,Math.ceil(rawInc/roundTo)*roundTo);var lastBid=startBid+increment*(lines-1);var targetSale=value*targetPct/100;var bidsToTarget=targetSale>startBid?Math.ceil((targetSale-startBid)/increment):0;var nextBid=startBid+increment;var startDiscountPct=value>0?(1-startBid/value)*100:0;return {startBid:startBid,increment:increment,lastBid:lastBid,bidsToTarget:bidsToTarget,rawStart:rawStart,rawIncrement:rawInc,targetSale:targetSale,nextBid:nextBid,startDiscountPct:startDiscountPct};",
+        "results": [
+          {
+            "key": "startBid",
+            "label": "Starting bid",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Rounded up from the chosen percentage of value"
+          },
+          {
+            "key": "increment",
+            "label": "Bid increment",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Rounded to the chosen currency step"
+          },
+          {
+            "key": "lastBid",
+            "label": "Top line on the sheet",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Value of the last writer line"
+          },
+          {
+            "key": "bidsToTarget",
+            "label": "Bids to target",
+            "format": "integer",
+            "sub": "Bids after the opening bid to reach target recovery"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "rawStart",
+            "label": "Unrounded starting bid",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "rawIncrement",
+            "label": "Unrounded increment",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "targetSale",
+            "label": "Target sale price",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "nextBid",
+            "label": "Next bid after opening",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "startDiscountPct",
+            "label": "Starting bid discount",
+            "format": "percent",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.startingPct > 40",
+            "level": "info",
+            "text": "A starting bid above 40% of value may look expensive beside other items. Watch how many sheets stay empty in the first hour."
+          },
+          {
+            "when": "v.targetRecoveryPct > 110",
+            "level": "warn",
+            "text": "A target above 110% of fair value is ambitious for a silent auction. Set the target lower or plan a live appeal for the difference."
+          },
+          {
+            "when": "m.bidsToTarget > v.sheetLines",
+            "level": "warn",
+            "text": "Reaching the target needs more bids than the sheet has lines. Print more lines or add a continuation page."
+          },
+          {
+            "when": "m.startBid > 0",
+            "level": "ok",
+            "text": "Print the same starting bid and increment on the bid sheet and in the catalog so checkout sees one number."
+          }
+        ],
+        "copy": {
+          "title": "PADDLETALLY — BID SHEET SETUP",
+          "lines": [
+            "Item value: {itemValue} · starting bid: {startBid} ({startingPct}% rounded) · increment: {increment}",
+            "Bid sheet: {sheetLines} lines · top line: {lastBid} · next bid: {nextBid}",
+            "Target sale at {targetRecoveryPct}% of value: {targetSale}",
+            "Bids needed after opening bid to reach target: {bidsToTarget}"
+          ],
+          "footer": "Print the starting bid and increment at the top of every bid sheet. Keep the sheet number matched to the item catalog."
+        }
+      }
+    },
+    {
+      "slug": "fundraiser-net-estimator",
+      "name": "Charity Auction Net Proceeds Estimator",
+      "navLabel": "Net Proceeds Estimator",
+      "navHint": "Revenue, fees and net",
+      "cardTitle": "Charity Auction Net Proceeds Estimator",
+      "cardDescription": "Add silent, live, paddle raise and ticket revenue, then subtract card fees, item costs and event costs to see net proceeds.",
+      "cardCta": "Estimate net proceeds",
+      "icon": "gauge",
+      "seoTitle": "Charity Auction Net Proceeds Estimator (Free) | PaddleTally",
+      "seoDescription": "Free fundraiser net proceeds calculator: enter silent and live auction revenue, paddle raise, ticket sales, card fees, item costs and event costs to see net profit, margin and per-guest return.",
+      "eyebrow": "Free auction finance tool",
+      "heroTitle": "Charity Auction Net Proceeds Estimator",
+      "heroLead": "See what the auction actually raises after card fees, item costs and event costs.",
+      "metaPills": [
+        "No sign-up",
+        "Net after fees",
+        "Works on mobile"
+      ],
+      "intro": "Auction publicity usually quotes gross revenue. The committee has to bank net proceeds. Card fees, catering, printing, rental items and procured auction packages all come out of the same night, and a sold-out event can still lose money if the costs are not added up. This estimator separates gross revenue from fees and costs so the net number is visible before the event and after the last invoice.",
+      "formulaTitle": "How net proceeds are calculated",
+      "formulaLead": "Revenue streams are added first. Card fees, item costs and event costs are then subtracted, and the result is shown as a margin, a per-guest figure and progress toward the goal.",
+      "formulas": [
+        {
+          "label": "Gross revenue",
+          "code": "Silent auction + Live auction + Paddle raise + Ticket sales",
+          "note": "Count only money the event expects to collect, not the retail value of donated items."
+        },
+        {
+          "label": "Card fees",
+          "code": "Gross revenue × Card fee % ÷ 100",
+          "note": "Check the processor rate for the card mix you expect, including online ticket sales."
+        },
+        {
+          "label": "Net proceeds",
+          "code": "Gross revenue − Card fees − Item costs − Event costs",
+          "note": "Item costs include purchased packages and supplies; event costs include venue, food, printing and setup."
+        },
+        {
+          "label": "Net per guest",
+          "code": "Net proceeds ÷ Guests",
+          "note": "Useful for comparing this event with a smaller dinner or a direct appeal."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Gross auction revenue",
+            "$6,500 + $4,500 + $2,200 + $1,500",
+            "$14,700"
+          ],
+          [
+            "Card fees",
+            "$14,700 × 3%",
+            "$441"
+          ],
+          [
+            "Item cost",
+            "Purchased items and supplies",
+            "$1,200"
+          ],
+          [
+            "Event cost",
+            "Venue, food, printing and setup",
+            "$3,800"
+          ],
+          [
+            "Total costs",
+            "$441 + $1,200 + $3,800",
+            "$5,441"
+          ],
+          [
+            "Net proceeds",
+            "$14,700 − $5,441",
+            "$9,259"
+          ],
+          [
+            "Net margin",
+            "$9,259 ÷ $14,700",
+            "63.0%"
+          ],
+          [
+            "Net per guest",
+            "$9,259 ÷ 120",
+            "$77.16"
+          ]
+        ]
+      },
+      "howToTitle": "How to estimate auction net proceeds without fooling yourself",
+      "steps": [
+        "Enter revenue by source: silent auction, live auction, paddle raise and ticket sales. Keep ticket sales separate from auction items.",
+        "Use the card fee rate your processor actually charges. If some guests pay cash or check, lower the percentage to match the expected mix.",
+        "Add item costs for anything the committee bought, plus display supplies and transportation. Donated items have a zero purchase cost but may still need a basket or wrap.",
+        "Add event costs: venue, catering, rentals, printing, signage, entertainment and cleaning. These are the lines most often left out of the first estimate.",
+        "Enter the guest count and fundraising goal, then compare the net figure with the goal before setting ticket prices or sponsor asks."
+      ],
+      "notes": [
+        {
+          "heading": "Gross is not the number you bank",
+          "body": "A $14,700 gross auction sounds better than a $9,259 net one, but the second number is what pays for the playground or the scholarship fund. Card fees alone are usually 2–3.5% of revenue, and event costs often take another quarter or more. Put the net line on the committee's summary page. It keeps the conversation focused on the result rather than the size of the headline."
+        },
+        {
+          "heading": "Per-guest return helps compare formats",
+          "body": "Net per guest shows whether a smaller, higher-touch dinner beats a larger, lower-cost gym event. If a 120-guest gala nets $77 per guest and an 80-guest dinner nets $120 per guest, the smaller event may be worth repeating. The comparison is not perfect because the two events serve different audiences, but it is a better starting point than gross revenue alone."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I include donated item value in revenue?",
+          "a": "No. Donated items are revenue only when someone pays for them. The retail value is useful for bid sheet starting bids and donor thank-you letters, but putting the full retail value in revenue makes the auction look far larger than the money it brings in."
+        },
+        {
+          "q": "What costs are easy to forget in an auction budget?",
+          "a": "Card processing fees, printing and signage, table and chair rentals, catering service charges, cleaning deposits, item wrapping and transport, plus the cost of any packages the committee bought. Add a small contingency line if the event uses rented equipment or a caterer with a minimum spend."
+        },
+        {
+          "q": "Is net margin or net proceeds more useful?",
+          "a": "Both. Net proceeds tells you how much the cause receives. Net margin shows how efficiently the event turned revenue into money for the cause. A high gross with a thin margin is harder to repeat because volunteers burn out covering the same costs."
+        }
+      ],
+      "calc": {
+        "title": "Charity Auction Net Proceeds Estimator",
+        "subtitle": "Revenue streams, fees and costs to net proceeds and goal progress.",
+        "kicker": "Net proceeds",
+        "note": "Use expected collected revenue and include all event costs, not only auction item costs.",
+        "presets": [
+          {
+            "key": "school-gala",
+            "label": "School gala · 120 guests",
+            "values": {
+              "silentRevenue": 6500,
+              "liveRevenue": 4500,
+              "paddleRaise": 2200,
+              "ticketRevenue": 1500,
+              "itemCost": 1200,
+              "eventCost": 3800,
+              "cardFeePct": 3,
+              "guests": 120,
+              "goal": 16000
+            }
+          },
+          {
+            "key": "spring-carnival",
+            "label": "Spring carnival · 260 guests",
+            "values": {
+              "silentRevenue": 4200,
+              "liveRevenue": 0,
+              "paddleRaise": 0,
+              "ticketRevenue": 3600,
+              "itemCost": 700,
+              "eventCost": 1900,
+              "cardFeePct": 3,
+              "guests": 260,
+              "goal": 8000
+            }
+          },
+          {
+            "key": "live-auction-dinner",
+            "label": "Live auction dinner · 180 guests",
+            "values": {
+              "silentRevenue": 3000,
+              "liveRevenue": 12000,
+              "paddleRaise": 5000,
+              "ticketRevenue": 6000,
+              "itemCost": 3800,
+              "eventCost": 7500,
+              "cardFeePct": 3.5,
+              "guests": 180,
+              "goal": 28000
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "silentRevenue",
+            "label": "Silent auction revenue",
+            "type": "number",
+            "default": 6500,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "liveRevenue",
+            "label": "Live auction revenue",
+            "type": "number",
+            "default": 4500,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "paddleRaise",
+            "label": "Paddle raise revenue",
+            "type": "number",
+            "default": 2200,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "ticketRevenue",
+            "label": "Ticket and sponsorship revenue",
+            "type": "number",
+            "default": 1500,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "itemCost",
+            "label": "Item and supply cost",
+            "type": "number",
+            "default": 1200,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "eventCost",
+            "label": "Event cost",
+            "type": "number",
+            "default": 3800,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "cardFeePct",
+            "label": "Card fee rate",
+            "type": "range",
+            "default": 3,
+            "min": 0,
+            "max": 6,
+            "step": 0.1,
+            "unit": "%"
+          },
+          {
+            "key": "guests",
+            "label": "Guests attending",
+            "type": "number",
+            "default": 120,
+            "min": 1,
+            "max": 2000,
+            "step": 1
+          },
+          {
+            "key": "goal",
+            "label": "Fundraising goal",
+            "type": "number",
+            "default": 16000,
+            "min": 1,
+            "step": 500,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var silent=Math.max(0,Number(v.silentRevenue));var live=Math.max(0,Number(v.liveRevenue));var paddle=Math.max(0,Number(v.paddleRaise));var ticket=Math.max(0,Number(v.ticketRevenue));var itemCost=Math.max(0,Number(v.itemCost));var eventCost=Math.max(0,Number(v.eventCost));var feePct=Math.max(0,Number(v.cardFeePct));var guests=Math.max(1,Number(v.guests));var goal=Math.max(1,Number(v.goal));var gross=silent+live+paddle+ticket;var cardFees=gross*feePct/100;var totalCosts=cardFees+itemCost+eventCost;var net=gross-totalCosts;var marginPct=gross>0?net/gross*100:0;var netPerGuest=net/guests;var goalAttainment=net/goal*100;var costSharePct=gross>0?totalCosts/gross*100:0;return {netProceeds:net,marginPct:marginPct,netPerGuest:netPerGuest,goalAttainment:goalAttainment,grossRevenue:gross,cardFees:cardFees,itemCost:itemCost,eventCost:eventCost,totalCosts:totalCosts,costSharePct:costSharePct};",
+        "results": [
+          {
+            "key": "netProceeds",
+            "label": "Net proceeds",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Revenue after card fees, item costs and event costs"
+          },
+          {
+            "key": "marginPct",
+            "label": "Net margin",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Net proceeds ÷ gross revenue"
+          },
+          {
+            "key": "netPerGuest",
+            "label": "Net per guest",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Useful for comparing event formats"
+          },
+          {
+            "key": "goalAttainment",
+            "label": "Goal coverage",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Net proceeds ÷ fundraising goal"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "grossRevenue",
+            "label": "Gross revenue",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "cardFees",
+            "label": "Card fees",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "itemCost",
+            "label": "Item and supply cost",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "eventCost",
+            "label": "Event cost",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "totalCosts",
+            "label": "Total costs",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "costSharePct",
+            "label": "Cost share of revenue",
+            "format": "percent",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.marginPct < 50",
+            "level": "warn",
+            "text": "Net margin below 50% leaves little room for a weak auction night. Check the largest cost lines and whether ticket or sponsorship revenue can rise."
+          },
+          {
+            "when": "m.netProceeds < 0",
+            "level": "warn",
+            "text": "The event is projected to lose money. Reduce event costs, raise ticket or sponsor revenue, or move to a simpler format before committing deposits."
+          },
+          {
+            "when": "m.goalAttainment < 80",
+            "level": "info",
+            "text": "Net proceeds are below 80% of the goal. Use the gap to plan a paddle raise, matching gift or direct appeal rather than hoping auction competition covers it."
+          },
+          {
+            "when": "v.itemCost > m.grossRevenue * 0.2",
+            "level": "info",
+            "text": "Item cost is more than 20% of gross revenue. Check whether purchased packages are earning their place beside donated items."
+          }
+        ],
+        "copy": {
+          "title": "PADDLETALLY — AUCTION NET PROCEEDS",
+          "lines": [
+            "Revenue: silent {silentRevenue} + live {liveRevenue} + paddle raise {paddleRaise} + tickets {ticketRevenue} = {grossRevenue}",
+            "Card fees at {cardFeePct}%: {cardFees} · item cost: {itemCost} · event cost: {eventCost}",
+            "Total costs: {totalCosts} · net proceeds: {netProceeds} · net margin: {marginPct}",
+            "Net per guest: {netPerGuest} · goal coverage: {goalAttainment} of {goal}"
+          ],
+          "footer": "Estimate only. Reconcile the final net figure with the cash box, processor statement and paid invoices after the event."
+        }
+      }
+    },
+    {
+      "slug": "checkout-lane-planner",
+      "name": "Auction Checkout Line & Volunteer Planner",
+      "navLabel": "Checkout Lane Planner",
+      "navHint": "Lanes, minutes and volunteers",
+      "cardTitle": "Auction Checkout Line & Volunteer Planner",
+      "cardDescription": "Plan how many checkout lanes and volunteers you need, how long the line takes and how many volunteer hours to schedule.",
+      "cardCta": "Plan checkout lanes",
+      "icon": "clock",
+      "seoTitle": "Auction Checkout Line & Volunteer Planner (Free) | PaddleTally",
+      "seoDescription": "Free auction checkout planner: enter winning bidders, average checkout time, number of lanes, recheck rate and buffer to see total checkout minutes, throughput and volunteer hours.",
+      "eyebrow": "Free checkout planning tool",
+      "heroTitle": "Auction Checkout Line & Volunteer Planner",
+      "heroLead": "Size the checkout table before the night so the line does not stall at 9 p.m.",
+      "metaPills": [
+        "No sign-up",
+        "Lanes + volunteers",
+        "Works on mobile"
+      ],
+      "intro": "The auction is over and the line is forty people deep. Checkout is the last impression of the night and the point where mistakes are hardest to fix. This planner converts winning bidders, average checkout time, lane count and a realistic recheck allowance into total minutes, throughput and volunteer hours. Use it to decide how many tables and helpers to schedule.",
+      "formulaTitle": "How the checkout window is estimated",
+      "formulaLead": "The model spreads transactions across lanes, adds an allowance for bid rechecks and a line buffer, then adds setup time and multiplies by the volunteers on each lane.",
+      "formulas": [
+        {
+          "label": "Effective transactions",
+          "code": "Winning bidders × (1 + Recheck % ÷ 100)",
+          "note": "Rechecks cover missing item sheets, name confusion and payment questions."
+        },
+        {
+          "label": "Service minutes per lane",
+          "code": "(Effective transactions × Seconds per checkout ÷ 60) ÷ Lanes",
+          "note": "Each lane handles the same share of bidders."
+        },
+        {
+          "label": "Checkout window",
+          "code": "Service minutes per lane × (1 + Buffer % ÷ 100) + Setup minutes",
+          "note": "The buffer covers a rush at the end and card reader slowdowns."
+        },
+        {
+          "label": "Volunteer hours",
+          "code": "Checkout window ÷ 60 × Volunteers needed",
+          "note": "Volunteers needed = lanes × volunteers per lane."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Transactions",
+            "140 winning bidders",
+            "140"
+          ],
+          [
+            "Recheck transactions",
+            "140 × 1.20",
+            "168"
+          ],
+          [
+            "Service minutes",
+            "168 × 75 s ÷ 60",
+            "210 min"
+          ],
+          [
+            "Minutes per lane",
+            "210 ÷ 4 lanes",
+            "52.5 min"
+          ],
+          [
+            "Buffer",
+            "52.5 × 1.15",
+            "60.4 min"
+          ],
+          [
+            "Setup",
+            "Checkout tables and signs",
+            "20.0 min"
+          ],
+          [
+            "Total window",
+            "60.4 + 20.0",
+            "80.4 min"
+          ],
+          [
+            "Throughput",
+            "4 lanes × 3,600 ÷ 75 s",
+            "192 bidders / hour"
+          ]
+        ]
+      },
+      "howToTitle": "How to plan a checkout table that keeps moving",
+      "steps": [
+        "Count winning bidders, not guests. One bidder may owe for three items, so payment still happens once.",
+        "Time one realistic checkout with a printed item sheet: find the bidder, match the sheets, add the total and take payment. 60–90 seconds is common with paper sheets.",
+        "Choose lane count and volunteers per lane. A lane needs one person on lookup and totals and one on payment or runner support.",
+        "Add a recheck percentage for items with missing sheets, tied bids or unclear handwriting. Twenty percent is a sensible starting point for a paper auction.",
+        "Schedule volunteer shifts for the full checkout window plus setup and a short reconciliation period after the last bidder."
+      ],
+      "notes": [
+        {
+          "heading": "Two lanes with clear roles beat four chaotic ones",
+          "body": "A checkout lane only moves as fast as its slowest step. If the person finding bidder sheets is also taking payment, the line stops every time a card reader hesitates. Split the roles: one volunteer matches bidder number to item sheets and writes the total, one takes payment and stamps the sheet paid. Two lanes with clear roles often finish faster than four lanes where everyone is improvising."
+        },
+        {
+          "heading": "Plan the last half hour",
+          "body": "Most checkout traffic arrives in the first fifteen minutes after bidding closes, and the last bidders arrive twenty minutes later after saying goodbye. The buffer in this planner is not padding; it is the difference between a queue and a crowd. If the calculated window is 80 minutes, schedule volunteers for at least 95 minutes including setup and reconciliation."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How long does auction checkout take for 140 bidders?",
+          "a": "With 140 winning bidders, 75 seconds average checkout, four lanes, a 20% recheck allowance and a 15% buffer, the calculated window is about 80 minutes including 20 minutes of setup. More lanes reduce the queue but require more trained volunteers."
+        },
+        {
+          "q": "Why add a recheck percentage?",
+          "a": "Paper auctions produce rechecks: a bidder writes on the wrong line, a sheet goes missing or two people share a bidder number. A recheck allowance adds time for those cases and keeps the volunteer schedule honest."
+        },
+        {
+          "q": "How many volunteers should I schedule for checkout?",
+          "a": "Plan for the lanes multiplied by volunteers per lane, plus one runner for missing items and one person on reconciliation. For four lanes with two volunteers each, that is nine people including the runner and reconciler."
+        }
+      ],
+      "calc": {
+        "title": "Auction Checkout Line & Volunteer Planner",
+        "subtitle": "Bidders, lanes and recheck time to a checkout window and volunteer hours.",
+        "kicker": "Checkout window",
+        "note": "Use winning bidders, not total guests. Add setup and reconciliation time around the calculated window.",
+        "presets": [
+          {
+            "key": "school-gym-checkout",
+            "label": "School gym · 140 bidders",
+            "values": {
+              "winningBidders": 140,
+              "avgCheckoutSeconds": 75,
+              "lanes": 4,
+              "volunteersPerLane": 2,
+              "setupMinutes": 20,
+              "recheckPct": 20,
+              "bufferPct": 15
+            }
+          },
+          {
+            "key": "small-cafeteria",
+            "label": "Small cafeteria · 80 bidders",
+            "values": {
+              "winningBidders": 80,
+              "avgCheckoutSeconds": 60,
+              "lanes": 2,
+              "volunteersPerLane": 2,
+              "setupMinutes": 15,
+              "recheckPct": 15,
+              "bufferPct": 10
+            }
+          },
+          {
+            "key": "large-gala",
+            "label": "Large gala · 320 bidders",
+            "values": {
+              "winningBidders": 320,
+              "avgCheckoutSeconds": 90,
+              "lanes": 6,
+              "volunteersPerLane": 3,
+              "setupMinutes": 25,
+              "recheckPct": 25,
+              "bufferPct": 20
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "winningBidders",
+            "label": "Winning bidders",
+            "type": "number",
+            "default": 140,
+            "min": 1,
+            "max": 2000,
+            "step": 1
+          },
+          {
+            "key": "avgCheckoutSeconds",
+            "label": "Seconds per checkout",
+            "type": "number",
+            "default": 75,
+            "min": 15,
+            "max": 300,
+            "step": 5,
+            "unit": "s"
+          },
+          {
+            "key": "lanes",
+            "label": "Checkout lanes",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "key": "volunteersPerLane",
+            "label": "Volunteers per lane",
+            "type": "number",
+            "default": 2,
+            "min": 1,
+            "max": 5,
+            "step": 1
+          },
+          {
+            "key": "setupMinutes",
+            "label": "Setup minutes",
+            "type": "number",
+            "default": 20,
+            "min": 0,
+            "max": 180,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "recheckPct",
+            "label": "Recheck allowance",
+            "type": "range",
+            "default": 20,
+            "min": 0,
+            "max": 50,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "bufferPct",
+            "label": "Line buffer",
+            "type": "range",
+            "default": 15,
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var bidders=Math.max(1,Math.round(Number(v.winningBidders)));var seconds=Math.max(15,Number(v.avgCheckoutSeconds));var laneCount=Math.max(1,Math.round(Number(v.lanes)));var perLaneVols=Math.max(1,Math.round(Number(v.volunteersPerLane)));var setup=Math.max(0,Number(v.setupMinutes));var recheck=Math.max(0,Number(v.recheckPct))/100;var buffer=Math.max(0,Number(v.bufferPct))/100;var effective=bidders*(1+recheck);var serviceMinutes=effective*seconds/60;var minutesPerLane=serviceMinutes/laneCount;var queueMinutes=minutesPerLane*(1+buffer);var totalMinutes=queueMinutes+setup;var throughputPerHour=laneCount*3600/seconds;var volunteersNeeded=laneCount*perLaneVols;var volunteerHours=totalMinutes/60*volunteersNeeded;var transactionsPerLane=bidders/laneCount;return {totalMinutes:totalMinutes,throughputPerHour:throughputPerHour,volunteersNeeded:volunteersNeeded,volunteerHours:volunteerHours,queueMinutes:queueMinutes,setupMinutes:setup,effectiveTransactions:effective,transactionsPerLane:transactionsPerLane,throughputPerLane:3600/seconds};",
+        "results": [
+          {
+            "key": "totalMinutes",
+            "label": "Checkout window",
+            "format": "number",
+            "digits": 0,
+            "sub": "Minutes including setup and line buffer"
+          },
+          {
+            "key": "throughputPerHour",
+            "label": "Bidders per hour",
+            "format": "number",
+            "digits": 0,
+            "sub": "Across all lanes at the average checkout time"
+          },
+          {
+            "key": "volunteersNeeded",
+            "label": "Checkout volunteers",
+            "format": "integer",
+            "sub": "Lanes × volunteers per lane"
+          },
+          {
+            "key": "volunteerHours",
+            "label": "Volunteer hours",
+            "format": "number",
+            "digits": 1,
+            "sub": "Total time across all checkout volunteers"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "queueMinutes",
+            "label": "Queue minutes before setup",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "setupMinutes",
+            "label": "Setup minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "effectiveTransactions",
+            "label": "Transactions with rechecks",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "transactionsPerLane",
+            "label": "Bidders per lane",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "throughputPerLane",
+            "label": "Bidders per lane per hour",
+            "format": "number",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.avgCheckoutSeconds > 90",
+            "level": "warn",
+            "text": "Checkout over 90 seconds per bidder will create a queue. Add a sheet-lookup volunteer or pre-total bidder handoff slips before the line forms."
+          },
+          {
+            "when": "m.totalMinutes > 90",
+            "level": "warn",
+            "text": "A checkout window over 90 minutes is long for a school night. Add a lane, pre-sort bid sheets or stagger item collection."
+          },
+          {
+            "when": "v.lanes > 6",
+            "level": "info",
+            "text": "More than six lanes needs strong signage and a runner. Bidders will join the shortest line, so assign a greeter to direct traffic."
+          },
+          {
+            "when": "m.totalMinutes > 0",
+            "level": "ok",
+            "text": "Print bidder handoff slips before checkout opens so each bidder arrives with a matching sheet and fewer rechecks."
+          }
+        ],
+        "copy": {
+          "title": "PADDLETALLY — CHECKOUT WINDOW",
+          "lines": [
+            "Winning bidders: {winningBidders} · average checkout: {avgCheckoutSeconds} s · recheck allowance: {recheckPct}%",
+            "Lanes: {lanes} × {volunteersPerLane} volunteers = {volunteersNeeded} checkout volunteers",
+            "Checkout window: {totalMinutes} minutes including {setupMinutes} minutes setup",
+            "Throughput: {throughputPerHour} bidders per hour · volunteer hours: {volunteerHours}"
+          ],
+          "footer": "Schedule volunteers for the full window plus a short reconciliation block. Pre-sort bid sheets by bidder number before bidding closes."
+        }
+      }
+    },
+    {
+      "slug": "paddle-raise-totalizer",
+      "name": "Live Paddle Raise & Raffle Totalizer",
+      "navLabel": "Paddle Raise Totalizer",
+      "navHint": "Pledges, raffle and match",
+      "cardTitle": "Live Paddle Raise & Raffle Totalizer",
+      "cardDescription": "Total pledge tiers, raffle ticket sales, matching gifts and goal progress for a live paddle raise.",
+      "cardCta": "Total a paddle raise",
+      "icon": "gauge",
+      "seoTitle": "Live Paddle Raise & Raffle Totalizer (Free) | PaddleTally",
+      "seoDescription": "Free paddle raise calculator: enter pledge counts by tier, raffle tickets and price, matching gift percentage and goal to see paddle total, raffle income, match and grand total.",
+      "eyebrow": "Free paddle raise tool",
+      "heroTitle": "Live Paddle Raise & Raffle Totalizer",
+      "heroLead": "Total the pledge tiers, raffle tickets and matching gift in one place before the cash box is closed.",
+      "metaPills": [
+        "No sign-up",
+        "Pledge tiers + match",
+        "Works on mobile"
+      ],
+      "intro": "The paddle raise is often the fastest money of the night and the easiest to miscount. Pledges are written on cards, raffle tickets are sold at the door and a sponsor match may apply to part of the total. This totalizer adds the tiers, raffle income and match, then compares the result with the goal so the appeal can adjust while people are still in the room.",
+      "formulaTitle": "How the paddle raise total is built",
+      "formulaLead": "Each pledge tier is multiplied by its count, raffle tickets are multiplied by price and the match is applied to the paddle raise total.",
+      "formulas": [
+        {
+          "label": "Paddle raise total",
+          "code": "(Tier 1 × $100) + (Tier 2 × $250) + (Tier 3 × $500) + (Tier 4 × $1,000)",
+          "note": "Count distinct pledges at each level, not the same donor at multiple levels unless they pledged separately."
+        },
+        {
+          "label": "Raffle income",
+          "code": "Raffle tickets sold × Ticket price",
+          "note": "Keep raffle income separate from paddle raise pledges in the report."
+        },
+        {
+          "label": "Matching gift",
+          "code": "Paddle raise total × Match % ÷ 100",
+          "note": "Apply only the match rate the sponsor confirmed in writing, and check the cap if there is one."
+        },
+        {
+          "label": "Grand total",
+          "code": "Paddle raise + Raffle income + Matching gift",
+          "note": "Compare with the goal and the cash box before announcing a total."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Tier 1 pledges",
+            "35 × $100",
+            "$3,500"
+          ],
+          [
+            "Tier 2 pledges",
+            "18 × $250",
+            "$4,500"
+          ],
+          [
+            "Tier 3 pledges",
+            "8 × $500",
+            "$4,000"
+          ],
+          [
+            "Tier 4 pledges",
+            "3 × $1,000",
+            "$3,000"
+          ],
+          [
+            "Paddle raise total",
+            "$3,500 + $4,500 + $4,000 + $3,000",
+            "$15,000"
+          ],
+          [
+            "Raffle",
+            "180 × $10",
+            "$1,800"
+          ],
+          [
+            "Match",
+            "$15,000 × 50%",
+            "$7,500"
+          ],
+          [
+            "Grand total",
+            "$15,000 + $1,800 + $7,500",
+            "$24,300"
+          ]
+        ]
+      },
+      "howToTitle": "How to total a paddle raise without losing a pledge",
+      "steps": [
+        "Count pledge cards by tier and enter each count. Keep the cards in tier order so a second person can recount if the total looks wrong.",
+        "Enter raffle tickets sold and the ticket price. If you sold multiple ticket types, sum the income first and divide by one average price for a quick check.",
+        "Add the confirmed match rate from the sponsor. If the match has a cap, compare the calculated match with the cap and use the lower number in the final total.",
+        "Compare the grand total with the goal and with the expected cash box. A gap before pledges are collected is much easier to close while donors are still in the room.",
+        "Record the final total on the reconciliation sheet and keep the pledge cards in a labelled envelope for the treasurer."
+      ],
+      "notes": [
+        {
+          "heading": "Keep pledges, raffle and match separate",
+          "body": "Each bucket has a different follow-up. Pledges may need an invoice or an online payment link after the event, raffle income is collected at the door and a matching gift usually requires a sponsor form or a confirmation email. Keeping three separate totals makes the follow-up shorter and gives the treasurer a clean record when the bank deposit does not match the announced number."
+        },
+        {
+          "heading": "Check the match rules before announcing the total",
+          "body": "A 50% match sounds simple until the sponsor caps it at $5,000 or excludes raffle and ticket income. Read the match letter before the appeal and enter the rate that actually applies to paddle raise pledges. It is much better to announce a conservative total and add a second cheque later than to promise a match the sponsor will not pay in full."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What are typical paddle raise pledge levels?",
+          "a": "Many school and nonprofit events use $100, $250, $500 and $1,000 levels because they are easy to read aloud and add up. The right levels depend on your audience; a smaller community event may use $50, $100, $250 and $500."
+        },
+        {
+          "q": "Does the sponsor match apply to raffle income?",
+          "a": "Usually not unless the sponsor says so in writing. Most matches apply to paddle raise pledges or direct donations. Use the calculated match for the pledge total and confirm any exception with the sponsor."
+        },
+        {
+          "q": "How do I reconcile the paddle raise total with the cash box?",
+          "a": "Group pledge cards by tier, count them, and compare the count with the totalizer. Add raffle ticket income and any in-person payments, then compare the sum with the cash box and card reader report. Investigate any difference the same night while cards are still available."
+        }
+      ],
+      "calc": {
+        "title": "Live Paddle Raise & Raffle Totalizer",
+        "subtitle": "Pledge tiers, raffle tickets and matching gift to a grand total.",
+        "kicker": "Paddle raise",
+        "note": "Count distinct pledges at each tier and apply only the match rate confirmed by the sponsor.",
+        "presets": [
+          {
+            "key": "school-pledge-night",
+            "label": "School pledge night",
+            "values": {
+              "tier1Count": 35,
+              "tier2Count": 18,
+              "tier3Count": 8,
+              "tier4Count": 3,
+              "raffleTickets": 180,
+              "rafflePrice": 10,
+              "matchPct": 50,
+              "goal": 25000
+            }
+          },
+          {
+            "key": "no-match-small",
+            "label": "Small event · no match",
+            "values": {
+              "tier1Count": 20,
+              "tier2Count": 10,
+              "tier3Count": 4,
+              "tier4Count": 1,
+              "raffleTickets": 90,
+              "rafflePrice": 10,
+              "matchPct": 0,
+              "goal": 7000
+            }
+          },
+          {
+            "key": "gala-with-match",
+            "label": "Gala · 75% match",
+            "values": {
+              "tier1Count": 50,
+              "tier2Count": 30,
+              "tier3Count": 15,
+              "tier4Count": 8,
+              "raffleTickets": 400,
+              "rafflePrice": 20,
+              "matchPct": 75,
+              "goal": 45000
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "tier1Count",
+            "label": "$100 pledges",
+            "type": "number",
+            "default": 35,
+            "min": 0,
+            "max": 2000,
+            "step": 1
+          },
+          {
+            "key": "tier2Count",
+            "label": "$250 pledges",
+            "type": "number",
+            "default": 18,
+            "min": 0,
+            "max": 2000,
+            "step": 1
+          },
+          {
+            "key": "tier3Count",
+            "label": "$500 pledges",
+            "type": "number",
+            "default": 8,
+            "min": 0,
+            "max": 2000,
+            "step": 1
+          },
+          {
+            "key": "tier4Count",
+            "label": "$1,000 pledges",
+            "type": "number",
+            "default": 3,
+            "min": 0,
+            "max": 2000,
+            "step": 1
+          },
+          {
+            "key": "raffleTickets",
+            "label": "Raffle tickets sold",
+            "type": "number",
+            "default": 180,
+            "min": 0,
+            "max": 10000,
+            "step": 1
+          },
+          {
+            "key": "rafflePrice",
+            "label": "Raffle ticket price",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "step": 1,
+            "prefix": "$"
+          },
+          {
+            "key": "matchPct",
+            "label": "Sponsor match",
+            "type": "range",
+            "default": 50,
+            "min": 0,
+            "max": 200,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "goal",
+            "label": "Event goal",
+            "type": "number",
+            "default": 25000,
+            "min": 1,
+            "step": 500,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var c1=Math.max(0,Math.round(Number(v.tier1Count)));var c2=Math.max(0,Math.round(Number(v.tier2Count)));var c3=Math.max(0,Math.round(Number(v.tier3Count)));var c4=Math.max(0,Math.round(Number(v.tier4Count)));var tickets=Math.max(0,Math.round(Number(v.raffleTickets)));var price=Math.max(0,Number(v.rafflePrice));var matchPct=Math.max(0,Number(v.matchPct));var goal=Math.max(1,Number(v.goal));var t1=c1*100;var t2=c2*250;var t3=c3*500;var t4=c4*1000;var paddle=t1+t2+t3+t4;var donors=c1+c2+c3+c4;var raffle=tickets*price;var match=paddle*matchPct/100;var grand=paddle+raffle+match;var avgPledge=donors>0?paddle/donors:0;var goalAttainment=grand/goal*100;return {grandTotal:grand,paddleTotal:paddle,avgPledge:avgPledge,goalAttainment:goalAttainment,donorCount:donors,tier1Total:t1,tier2Total:t2,tier3Total:t3,tier4Total:t4,raffleTotal:raffle,matchTotal:match};",
+        "results": [
+          {
+            "key": "grandTotal",
+            "label": "Grand total",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Paddle raise + raffle + match"
+          },
+          {
+            "key": "paddleTotal",
+            "label": "Paddle raise total",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Pledge tiers only"
+          },
+          {
+            "key": "avgPledge",
+            "label": "Average pledge",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Paddle total ÷ number of donors"
+          },
+          {
+            "key": "goalAttainment",
+            "label": "Goal coverage",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Grand total ÷ event goal"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "donorCount",
+            "label": "Pledging donors",
+            "format": "integer"
+          },
+          {
+            "key": "tier1Total",
+            "label": "$100 tier total",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "tier2Total",
+            "label": "$250 tier total",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "tier3Total",
+            "label": "$500 tier total",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "tier4Total",
+            "label": "$1,000 tier total",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "raffleTotal",
+            "label": "Raffle income",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "matchTotal",
+            "label": "Matching gift",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.matchPct > 0",
+            "level": "info",
+            "text": "A sponsor match is included. Confirm the match cap and whether raffle income qualifies before announcing the total."
+          },
+          {
+            "when": "m.goalAttainment >= 100",
+            "level": "ok",
+            "text": "The paddle raise, raffle and match reach the goal. Keep pledge cards grouped by tier for the treasurer."
+          },
+          {
+            "when": "m.donorCount < 20",
+            "level": "info",
+            "text": "Fewer than 20 pledging donors may leave the room underused. A second appeal or table captains can widen participation."
+          },
+          {
+            "when": "v.rafflePrice > 25",
+            "level": "info",
+            "text": "A higher ticket price can lift raffle income but may slow sales. Match the price to what your audience pays at similar events."
+          }
+        ],
+        "copy": {
+          "title": "PADDLETALLY — PADDLE RAISE TOTAL",
+          "lines": [
+            "Pledges: {tier1Count} × $100 + {tier2Count} × $250 + {tier3Count} × $500 + {tier4Count} × $1,000 = {paddleTotal}",
+            "Pledging donors: {donorCount} · average pledge: {avgPledge}",
+            "Raffle: {raffleTickets} tickets × {rafflePrice} = {raffleTotal} · match at {matchPct}%: {matchTotal}",
+            "Grand total: {grandTotal} · goal coverage: {goalAttainment} of {goal}"
+          ],
+          "footer": "Keep pledge cards grouped by tier and reconcile the grand total with the cash box and card reader before the handoff."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "silent auction bid sheet template",
+    "school auction checkout plan",
+    "pta fundraiser auction checklist",
+    "auction bid increment calculator",
+    "charity auction net proceeds calculator",
+    "paddle raise pledge tracker",
+    "school silent auction item catalog",
+    "nonprofit auction bid sheet printable",
+    "auction checkout volunteer schedule",
+    "raffle ticket revenue calculator",
+    "pto auction planning spreadsheet",
+    "auction item starting bid formula",
+    "school fundraiser checkout line",
+    "live auction paddle raise totals",
+    "paper auction bid sheet layout"
+  ],
+  "guides": [
+    "silent-auction-bid-sheet-increments",
+    "school-auction-checkout-paddle-raise"
+  ]
+}

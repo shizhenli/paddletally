@@ -1,0 +1,36 @@
+{
+  "slug": "paddletally",
+  "siteId": "G13-paddletally",
+  "brandName": "PaddleTally",
+  "tagline": "School & Nonprofit Paper Auction Bid & Checkout Pack",
+  "niche": "PTA/PTO and small nonprofit paper auction organizers",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/paddletally",
+  "ga4MeasurementId": "",
+  "productName": "School Auction Paper Bid & Handoff Pack",
+  "productShortName": "Auction Bid & Handoff Pack",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_MpspfF84NxaXpzlOxC2zh",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "editorial-warm",
+  "heroImage": "/images/paddletally-hero.jpg",
+  "guideSlugs": [
+    "silent-auction-bid-sheet-increments",
+    "school-auction-checkout-paddle-raise"
+  ],
+  "tools": [
+    "/tools/bid-increment-calculator/",
+    "/tools/fundraiser-net-estimator/",
+    "/tools/checkout-lane-planner/",
+    "/tools/paddle-raise-totalizer/"
+  ],
+  "theme": {
+    "bg": "#FAF7FC",
+    "surface": "#FFFFFF",
+    "ink": "#1E1B4B",
+    "accent": "#7E22CE",
+    "accent_soft": "#F3E8FF",
+    "secondary": "#0F766E"
+  }
+}
